@@ -1,29 +1,33 @@
 {
     "name": "typescript-mcp-server-base",
     "version": "1.0.0",
-    "main": "index.js",
-    "type": "module",
-    "bin": {
-        "mcp-server": "./build/index.js"
-    },
+    "private": true,
     "scripts": {
-        "build": "tsc"
+        "dev": "next dev",
+        "build": "next build",
+        "start": "next start",
+        "lint": "next lint"
     },
-    "files": [
-        "build"
-    ],
     "keywords": [],
     "author": "",
     "license": "ISC",
     "description": "",
     "dependencies": {
         "@huggingface/inference": "^4.13.18",
-        "@modelcontextprotocol/sdk": "^1.25.3",
+        "@modelcontextprotocol/sdk": "1.26.0",
         "korean-lunar-calendar": "^0.3.6",
+        "mcp-handler": "^1.1.0",
+        "next": "^16.2.6",
+        "react": "^19.2.6",
+        "react-dom": "^19.2.6",
         "zod": "^4.3.6"
     },
     "devDependencies": {
         "@types/node": "^24.10.9",
+        "@types/react": "^19.2.15",
+        "@types/react-dom": "^19.2.3",
+        "eslint": "^9",
+        "eslint-config-next": "^16.2.6",
         "typescript": "^5.9.3"
     }
 }
